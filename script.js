@@ -7,13 +7,14 @@ async function getWeather() {
         return;
     }
 
-    const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${apiKey}`;
+    const url = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&units=metric&appid=${apiKey}`;
 
     try {
         const response = await fetch(url);
 
         if (!response.ok) {
-            throw new Error("City not found! Please try again.");
+            // 404 is an unknown city; anything else (401 bad key, 429 rate limit, 5xx) is not the user's typo
+            throw new Error(response.status === 404 ? "City not found! Please try again." : `Weather service error (${response.status}). Please try again later.`);
         }
 
         const data = await response.json();
@@ -25,11 +26,16 @@ async function getWeather() {
     }
 }
 
+// Enter in the search box does the same as the button
+document.getElementById('city').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') getWeather();
+});
+
 function displayWeather(data) {
     const weatherDiv = document.getElementById('weather');
     const tempCelsius = data.main.temp.toFixed(1);
     const weatherCondition = data.weather[0].description;
-    const weatherIcon = `http://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
+    const weatherIcon = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
 
     // Change background dynamically based on weather condition
     document.body.style.background = getBackgroundByWeather(data.weather[0].main);
