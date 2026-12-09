@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="94" font-family="Poppins,Segoe UI,sans-serif">
+<defs><linearGradient id="g0"><stop offset="0" stop-color="#4facfe"/><stop offset="1" stop-color="#00f2fe"/></linearGradient></defs>
+<rect x="4" y="0" width="142" height="70" rx="10" fill="url(#g0)"/>
+<text x="75.0" y="88" text-anchor="middle" font-size="13" fill="#8b949e">clear</text>
+<defs><linearGradient id="g1"><stop offset="0" stop-color="#bdc3c7"/><stop offset="1" stop-color="#2c3e50"/></linearGradient></defs>
+<rect x="154" y="0" width="142" height="70" rx="10" fill="url(#g1)"/>
+<text x="225.0" y="88" text-anchor="middle" font-size="13" fill="#8b949e">clouds</text>
+<defs><linearGradient id="g2"><stop offset="0" stop-color="#00c6ff"/><stop offset="1" stop-color="#0072ff"/></linearGradient></defs>
+<rect x="304" y="0" width="142" height="70" rx="10" fill="url(#g2)"/>
+<text x="375.0" y="88" text-anchor="middle" font-size="13" fill="#8b949e">rain</text>
+<defs><linearGradient id="g3"><stop offset="0" stop-color="#373b44"/><stop offset="1" stop-color="#4286f4"/></linearGradient></defs>
+<rect x="454" y="0" width="142" height="70" rx="10" fill="url(#g3)"/>
+<text x="525.0" y="88" text-anchor="middle" font-size="13" fill="#8b949e">thunderstorm</text>
+<defs><linearGradient id="g4"><stop offset="0" stop-color="#e6dada"/><stop offset="1" stop-color="#274046"/></linearGradient></defs>
+<rect x="604" y="0" width="142" height="70" rx="10" fill="url(#g4)"/>
+<text x="675.0" y="88" text-anchor="middle" font-size="13" fill="#8b949e">snow</text>
+<defs><linearGradient id="g5"><stop offset="0" stop-color="#6dd5ed"/><stop offset="1" stop-color="#2193b0"/></linearGradient></defs>
+<rect x="754" y="0" width="142" height="70" rx="10" fill="url(#g5)"/>
+<text x="825.0" y="88" text-anchor="middle" font-size="13" fill="#8b949e">other</text>
+</svg>
