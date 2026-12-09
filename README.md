@@ -21,6 +21,13 @@
 - 📱 Responsive layout that works on phone and desktop
 - ⚡ No framework and no build step, just static files
 
+## ⚙️ How it works
+
+1. You type a city and press **Enter** or the button.
+2. `script.js` calls OpenWeatherMap's current-weather endpoint with the city name URL-encoded, in metric units.
+3. A 404 means an unknown city; any other error (bad key, rate limit, server) shows a service message instead.
+4. The card shows the icon, description, temperature, humidity and wind, and the page background changes with the sky (clear, clouds, rain, thunderstorm, snow).
+
 ## 🚀 Live Demo
 
 👉 **https://soham0777.github.io/Weather-forecast/**
@@ -45,5 +52,7 @@ Weather-forecast/
 ```
 
 ---
+
+**License:** MIT
 
 <div align="center">Made with ❤️ by <a href="https://github.com/soham0777">Soham Kadu</a></div>
